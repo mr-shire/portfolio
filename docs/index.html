@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-Agent AI Orchestration — Technical Case Study</title>
+  <meta name="description" content="Technical portfolio case study of a clean, modular 5-agent multi-model AI orchestration framework with mechanical Python guardrails, fresh-context cross-model auditing, and automated GitHub CI security checks.">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Multi-Agent Orchestration home">
+        <span class="brand-name">Multi-Agent Orchestration</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#roster">5-Agent Roster</a>
+        <a href="#deep-dive">Architecture</a>
+        <a href="#replicate">Replicate</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#replicate" class="btn btn-sm btn-primary desktop-only">Get Bootstrap Prompt</a>
+        <button
+          type="button"
+          id="menu-toggle"
+          class="btn-menu"
+          popovertarget="mobile-nav"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" popover="auto" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-head">
+      <span class="brand-name">Multi-Agent Orchestration</span>
+      <button type="button" class="btn-menu-close" popovertarget="mobile-nav" popovertargetaction="hide" aria-label="Close navigation menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="#roster">5-Agent Roster</a>
+      <a href="#deep-dive">Architecture Deep Dive</a>
+      <a href="#replicate">Reproducible Setup</a>
+    </div>
+    <div class="mobile-nav-actions">
+      <a href="#replicate" class="btn btn-primary btn-block">Get Bootstrap Prompt</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Technical Portfolio · Systems Architecture
+          </p>
+          <h1>A 5-agent AI system built with <span class="accent-text">mechanical guardrails</span>.</h1>
+          <p class="hero-sub">
+            A modular, vendor-portable architecture designed to coordinate strategy, technical operations,
+            web engineering, and independent cross-model auditing — enforced by Python governance scripts,
+            runtime lifecycle hooks, and automated GitHub CI security checks.
+          </p>
+          <div class="hero-actions">
+            <a href="#deep-dive" class="btn btn-primary btn-lg">Explore Architecture</a>
+            <a href="#replicate" class="btn btn-ghost btn-lg">Copy Bootstrap Prompt</a>
+          </div>
+          <ul class="capability-strip" aria-label="Key architecture traits">
+            <li>5-Agent Roster</li>
+            <li>Cross-Model Text Audit</li>
+            <li>Runtime Python Guards</li>
+            <li>Zero Secrets</li>
+          </ul>
+        </div>
+
+        <aside class="topology-card" aria-label="Five-stage orchestration pipeline diagram">
+          <div class="topology-head">
+            <span class="topology-title">Five-Stage Execution Pipeline</span>
+            <span class="badge-pass">Exit 0 Enforced</span>
+          </div>
+
+          <ol class="pipeline-steps">
+            <li class="pipe-node">
+              <span class="pipe-stage">Triage</span>
+              <div class="pipe-body">
+                <strong>Fast-Path Routing (@manager)</strong>
+                <span>Simple queries stay solo; full missions enter Stage 00</span>
+              </div>
+              <span class="pipe-pill">Low Quota</span>
+            </li>
+
+            <li class="pipe-node">
+              <span class="pipe-stage">Stage 00–01</span>
+              <div class="pipe-body">
+                <strong>Parallel Specialists (@strategy · @techops · @builder)</strong>
+                <span>Exclusive file write scopes inside isolated mission folders</span>
+              </div>
+              <span class="pipe-pill">Isolated</span>
+            </li>
+
+            <li class="pipe-node pipe-node--accent">
+              <span class="pipe-stage">Hard Guard</span>
+              <div class="pipe-body">
+                <strong>guard.py + check_governance.py + GitHub CI</strong>
+                <span>Blocks canon edits, secrets &amp; unsafe CSP headers</span>
+              </div>
+              <span class="pipe-pill pipe-pill--pass">PASS / FAIL</span>
+            </li>
+
+            <li class="pipe-node">
+              <span class="pipe-stage">Stage 02</span>
+              <div class="pipe-body">
+                <strong>Independent Cross-Model @critic</strong>
+                <span>Fresh isolated session on text briefs &amp; code diffs only</span>
+              </div>
+              <span class="pipe-pill">No Fallback</span>
+            </li>
+
+            <li class="pipe-node">
+              <span class="pipe-stage">Stage 03–04</span>
+              <div class="pipe-body">
+                <strong>Bounded Remediation → Synthesize &amp; Deliver</strong>
+                <span>Max 1 retry, human gate on spend/deploy, clean commit</span>
+              </div>
+              <span class="pipe-pill">Human Gate</span>
+            </li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5-Agent Roster -->
+    <section class="section section-subtle" id="roster" aria-labelledby="roster-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">System Roster</p>
+          <h2 id="roster-heading">Five lean roles with exclusive file ownership.</h2>
+          <p class="section-sub">
+            Every agent owns a single output file inside an isolated mission folder, preventing silent overwrites and unnecessary peer chatter.
+          </p>
+        </div>
+
+        <div class="roster-grid">
+          <article class="role-card">
+            <div class="role-top">
+              <span class="role-handle">@manager</span>
+              <span class="role-tier">Primary · Adaptive</span>
+            </div>
+            <h3>Orchestrator &amp; Triage</h3>
+            <p>Routes quick requests to single-agent chat. For full runs, anchors the brief, records Git checkpoints, dispatches specialists, runs max 1 remediation pass, and synthesizes delivery.</p>
+            <p class="role-scope"><code>00-brief.md · executive-summary.md</code></p>
+          </article>
+
+          <article class="role-card">
+            <div class="role-top">
+              <span class="role-handle">@strategy</span>
+              <span class="role-tier">Primary · High</span>
+            </div>
+            <h3>Strategy, Market &amp; Comms</h3>
+            <p>Owns market research with verified primary URLs, <code>[Estimate]</code> unit economics, regulatory scans, positioning, and clear client or website copy.</p>
+            <p class="role-scope"><code>01-strategy-comms.md</code></p>
+          </article>
+
+          <article class="role-card">
+            <div class="role-top">
+              <span class="role-handle">@techops</span>
+              <span class="role-tier">Primary · High / Extra</span>
+            </div>
+            <h3>Operations, Security &amp; Systems</h3>
+            <p>Designs SOPs, least-privilege cloud architecture, strict CSP/HSTS security headers, dependency hygiene, and free-tier cost bounds.</p>
+            <p class="role-scope"><code>02-techops.md</code></p>
+          </article>
+
+          <article class="role-card">
+            <div class="role-top">
+              <span class="role-handle">@builder</span>
+              <span class="role-tier">Conditional · Web &amp; Apps</span>
+            </div>
+            <h3>Product &amp; Web Builder</h3>
+            <p>Builds responsive CSP-pure HTML/CSS/JS sites, web apps, and automations; verifies desktop and mobile layouts in a headless browser and bundles offline previews.</p>
+            <p class="role-scope"><code>03-build.md · site/</code></p>
+          </article>
+
+          <article class="role-card role-card--critic">
+            <div class="role-top">
+              <span class="role-handle">@critic</span>
+              <span class="role-tier role-tier--critic">Separate Provider · Text-Only</span>
+            </div>
+            <h3>Independent Risk Auditor</h3>
+            <p>Runs in a strictly fresh context on canonical rules, text briefs, and code diffs only — classifying findings by severity and pausing instead of substituting models.</p>
+            <p class="role-scope"><code>04-critic-audit.md</code></p>
+          </article>
+        </div>
+
+        <div class="hygiene-bar" aria-label="Three quota hygiene rules">
+          <div class="hygiene-item">
+            <span class="hygiene-num">01</span>
+            <div>
+              <strong>Adaptive Effort Tiers</strong>
+              <p>Use Medium for routine syncs and summaries, High for strategy and architecture, and Extra only for complex security hardening or final deliverables.</p>
+            </div>
+          </div>
+          <div class="hygiene-item">
+            <span class="hygiene-num">02</span>
+            <div>
+              <strong>Fast-Path Triage</strong>
+              <p>Keep quick lookups, small edits, and drafts in single-agent mode with peer wake-ups disabled.</p>
+            </div>
+          </div>
+          <div class="hygiene-item">
+            <span class="hygiene-num">03</span>
+            <div>
+              <strong>Fresh Cross-Model Audit</strong>
+              <p>Avoid mid-thread provider flips; send only compact text briefs and code diffs to the auditor in an isolated session.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture Deep Dive (Accessible Tabs) -->
+    <section class="section section-white" id="deep-dive" aria-labelledby="deep-dive-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Architecture Deep Dive</p>
+          <h2 id="deep-dive-heading">Built so critical rules cannot be quietly skipped.</h2>
+          <p class="section-sub">
+            Switch tabs to inspect how mechanical hooks, five-stage execution, repository layout, and security/cost bounds work together.
+          </p>
+        </div>
+
+        <div class="tabs-shell" data-tabs>
+          <div class="tablist" role="tablist" focusgroup="tablist nomemory" aria-label="Blueprint architecture areas">
+            <button type="button" role="tab" id="tab-governance" aria-selected="true" focusgroupstart tabindex="0">Governance &amp; Hard Guards</button>
+            <button type="button" role="tab" id="tab-pipeline" aria-selected="false" tabindex="-1">5-Stage Execution &amp; Audit</button>
+            <button type="button" role="tab" id="tab-layout" aria-selected="false" tabindex="-1">Repository &amp; GitHub CI</button>
+            <button type="button" role="tab" id="tab-cost" aria-selected="false" tabindex="-1">Security &amp; Free-Tier Bounds</button>
+          </div>
+
+          <div class="tabpanels">
+            <div role="tabpanel" aria-labelledby="tab-governance" tabindex="0">
+              <div class="panel-card">
+                <div class="panel-grid">
+                  <div class="spec-block">
+                    <h3>PreToolUse Lifecycle Hook</h3>
+                    <p>Mechanically blocks file writes and destructive shell commands targeting read-only <code>canon/</code> rules, and stops hardcoded API keys, PATs, and private keys before they hit disk.</p>
+                  </div>
+                  <div class="spec-block">
+                    <h3>Static-Site CSP Validator</h3>
+                    <p><code>scripts/check_governance.py</code> verifies every static site <code>firebase.json</code> enforces strict CSP, HSTS, <code>X-Frame-Options: DENY</code>, <code>nosniff</code>, and zero inline scripts or styles.</p>
+                  </div>
+                  <div class="spec-block">
+                    <h3>CI Secret &amp; Canon Immutability</h3>
+                    <p>GitHub Actions runs Gitleaks across full commit history, Ruff linting, Python unit tests, and a PR gate that fails immediately if <code>canon/</code> is modified.</p>
+                  </div>
+                  <div class="spec-block">
+                    <h3>Four Hard-Blocker Pauses</h3>
+                    <p>Autonomous execution pauses strictly for: external spend, live production deploys, cross-model auditor unavailability, or unresolved <code>HIGH</code> security/policy defects.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div role="tabpanel" aria-labelledby="tab-pipeline" hidden="until-found">
+              <div class="panel-card">
+                <div class="panel-grid">
+                  <div class="spec-block">
+                    <h3>Stage 00 · Brief &amp; Git Checkpoint</h3>
+                    <p><code>@manager</code> enriches raw prompts into <code>00-brief.md</code>, anchors to <code>canon/</code> and <code>lessons/index.md</code>, and records a baseline commit before specialist execution.</p>
+                  </div>
+                  <div class="spec-block">
+                    <h3>Stage 01 · Exclusive Specialist Scopes</h3>
+                    <p><code>@strategy</code>, <code>@techops</code>, and conditional <code>@builder</code> work in parallel inside their exclusive deliverable files with zero peer wake-up loops.</p>
+                  </div>
+                  <div class="spec-block">
+                    <h3>Stage 02 · Fresh Cross-Model Audit</h3>
+                    <p><code>@critic</code> starts in a clean session on a separate provider model, auditing provenance, math consistency, security headers, and scope disclaimers into <code>04-critic-audit.md</code>.</p>
+                  </div>
+                  <div class="spec-block">
+                    <h3>Stage 03–04 · Bounded Remediation</h3>
+                    <p>At most one targeted fix pass (<code>max_retries = 1</code>) resolves substantive defects before synthesizing <code>executive-summary.md</code> and logging verified facts in <code>lessons/index.md</code>.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div role="tabpanel" aria-labelledby="tab-layout" hidden="until-found">
+              <div class="panel-card">
+                <div class="panel-split">
+                  <div>
+                    <h3>Modular Repository Tree</h3>
+                    <pre class="code-box"><code>portfolio/
+├── AGENTS.md                   # 5-agent roster &amp; contract
+├── GUARDRAILS.md               # Secret, spend &amp; governance locks
+├── canon/                      # Read-only canonical rules
+├── .agents/
+│   ├── hooks.json              # PreToolUse runtime guard wiring
+│   ├── workflows/run-mission.md
+│   └── skills/                 # 5 isolated specialist skills
+├── scripts/
+│   ├── hooks/guard.py          # Runtime canon &amp; secret blocker
+│   ├── hooks/test_guard.py     # Hook unit tests
+│   ├── check_governance.py     # Canon &amp; CSP header validator
+│   └── test_check_governance.py
+├── .github/workflows/
+│   ├── ci.yml                  # PR canon lock, Ruff &amp; unit tests
+│   └── secret-scan.yml         # Full-history Gitleaks scanner
+├── lessons/index.md            # Verified cross-mission ledger
+├── docs/                       # Case study &amp; static showcase site
+└── workspace/                  # Isolated per-mission folders</code></pre>
+                  </div>
+                  <div class="stack-col">
+                    <div class="spec-block">
+                      <h3>Local Pre-Commit Hygiene</h3>
+                      <p><code>.pre-commit-config.yaml</code> enforces valid JSON/YAML, blocks merge conflicts and files over 2 MB, runs <code>ruff-check</code>, and runs local Gitleaks before commits leave the machine.</p>
+                    </div>
+                    <div class="spec-block">
+                      <h3>Zero-Secret Git Boundary</h3>
+                      <p><code>.gitignore</code> blocks <code>.env*</code>, <code>*.pem</code>, <code>*.key</code>, and service-account JSONs, while <code>.gitleaks.toml</code> allowlists only synthetic unit-test fixtures.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div role="tabpanel" aria-labelledby="tab-cost" hidden="until-found">
+              <div class="panel-card">
+                <div class="panel-grid">
+                  <div class="spec-block">
+                    <h3>Environment-Only Credentials</h3>
+                    <p>Every API key or service token lives strictly in runtime environment variables or secret managers — never hardcoded in source files, configs, or commit history.</p>
+                  </div>
+                  <div class="spec-block">
+                    <h3>Static-First Hosting ($0 Target)</h3>
+                    <p>Static HTML/CSS/JS builds deploy with minimal bandwidth and hardened security headers, staying well inside no-cost static hosting limits.</p>
+                  </div>
+                  <div class="spec-block">
+                    <h3>Zero Paid Idle Compute</h3>
+                    <p>When serverless functions or databases are needed, enforce <code>minInstances: 0</code>, strict <code>maxInstances</code> caps, explicit query <code>limit()</code>, and dedicated security rules.</p>
+                  </div>
+                  <div class="spec-block">
+                    <h3>Explicit Spend &amp; Alert Gates</h3>
+                    <p>Pair provider-side monthly spending caps with low-threshold billing alerts (<code>$1</code> / <code>$5</code>) and classify any unguarded overage risk as a <code>HIGH</code> audit blocker.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- One-Shot Replication -->
+    <section class="section section-subtle" id="replicate" aria-labelledby="replicate-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Reproducible Architecture</p>
+          <h2 id="replicate-heading">Recreate the system from a single specification.</h2>
+          <p class="section-sub">
+            Swap in your own <code>[YOUR_...]</code> parameters to scaffold the 5-agent roster, mechanical Python guards, CI workflows, and test suite in a clean workspace.
+          </p>
+        </div>
+
+        <div class="replicate-grid">
+          <div class="code-card">
+            <div class="code-card-head">
+              <div>
+                <strong>One-Shot Bootstrap Prompt</strong>
+                <span class="code-meta">Modular specification · Zero secrets · Portable across stacks</span>
+              </div>
+              <span class="copy-wrap">
+                <button type="button" class="btn btn-sm btn-primary copy-button" command="--copy" commandfor="bootstrap-prompt">
+                  <span class="copy-label">Copy Prompt</span>
+                </button>
+                <span class="copy-tip" role="status"></span>
+              </span>
+            </div>
+            <pre class="code-scroll" tabindex="0"><code id="bootstrap-prompt">Build a clean, modular 5-agent multi-model AI orchestration system in this repository. Keep zero secrets, API keys, or personal emails in any file, and treat canonical rules in `canon/` as strictly read-only.
+
+Project placeholders:
+- Project name: [YOUR_PROJECT_NAME]
+- Primary worker model tier: [YOUR_PRIMARY_MODEL — Medium routine / High strategy &amp; arch / Extra security &amp; finals]
+- Cross-model text-only critic model: [YOUR_CRITIC_MODEL — strictly fresh context, no fallback]
+- Organization content &amp; compliance policy: [YOUR_POLICY_RULES]
+
+Create and verify with unit tests:
+1. Governance &amp; Canon: `canon/01-principles.md`, `canon/02-research-standards.md`, `GUARDRAILS.md` (zero secrets, env-only keys, canon/ immutability, hard-blocker pauses, quota hygiene, $0 free-tier static-first bounds), and `AGENTS.md` (5-agent roster with exclusive write scopes + 5-stage contract).
+2. Skills &amp; Runtime Hooks: 5 specialist `SKILL.md` files under `.agents/skills/` (`orchestrator`, `strategy-comms`, `technical-operations`, `product-builder`, `adversarial-critic`), `.agents/workflows/run-mission.md`, and `.agents/hooks.json` wired to `scripts/hooks/guard.py` (PreToolUse canon/ &amp; secret blocker).
+3. Mechanical Verification Scripts: `scripts/hooks/guard.py` + `scripts/hooks/test_guard.py`, and `scripts/check_governance.py` + `scripts/test_check_governance.py` (validating canon files, hardened `firebase.json` headers, and zero inline scripts/styles).
+4. GitHub Hygiene &amp; CI: `.gitignore`, `pyproject.toml`, `.pre-commit-config.yaml`, `.gitleaks.toml`, `.github/workflows/ci.yml` (PR canon/ lock, Ruff lint, governance validator &amp; unit tests), and `.github/workflows/secret-scan.yml` (full-history Gitleaks).</code></pre>
+          </div>
+
+          <div class="code-card code-card--dark">
+            <div class="code-card-head">
+              <div>
+                <strong>Verification &amp; Smoke-Test Commands</strong>
+                <span class="code-meta">Zero API spend · Local checks</span>
+              </div>
+              <span class="copy-wrap">
+                <button type="button" class="btn btn-sm btn-ghost-dark copy-button" command="--copy" commandfor="verify-cmds">
+                  <span class="copy-label">Copy Commands</span>
+                </button>
+                <span class="copy-tip" role="status"></span>
+              </span>
+            </div>
+            <pre class="code-scroll" tabindex="0"><code id="verify-cmds"># 1. Confirm canonical rules are untouched
+test "$(git diff canon/ | wc -c)" -eq 0 &amp;&amp; echo "CANON_OK"
+
+# 2. Lint &amp; syntax-check Python guards
+ruff check scripts/
+python3 -m py_compile scripts/*.py scripts/hooks/*.py
+
+# 3. Run governance header check &amp; unit test suites
+python3 scripts/check_governance.py --json
+python3 -m unittest discover -s scripts -p "test_*.py" -v</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span><strong>Multi-Agent AI Orchestration</strong> · Technical Case Study</span>
+      </div>
+      <p class="footer-note">
+        Designed for reproducibility · Zero secrets, hardcoded keys, or private endpoints.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

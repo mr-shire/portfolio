@@ -1,0 +1,24 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Credentials and key files
+*.pem
+*.key
+*service-account*.json
+*firebase-adminsdk*.json
+firebase-sa.json
+serviceAccountKey.json
+credentials*.json
+
+# Dependencies, caches and debug logs
+node_modules/
+__pycache__/
+*.pyc
+.ruff_cache/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# OS dotfiles
+.DS_Store

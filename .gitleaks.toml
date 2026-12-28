@@ -1,0 +1,10 @@
+title = "Multi-Agent Orchestration Gitleaks Configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignore synthetic unit-test fixtures"
+paths = [
+  '''^scripts/hooks/test_guard\.py$''',
+]

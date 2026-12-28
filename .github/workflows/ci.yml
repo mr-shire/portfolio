@@ -1,0 +1,52 @@
+name: CI (Governance, Ruff & Unit Tests)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-test:
+    name: Governance, Ruff lint, and Python unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify canonical canon/ files are untouched on PRs
+        if: github.event_name == 'pull_request'
+        run: |
+          CHANGED=$(git diff --name-only origin/${{ github.base_ref }}...HEAD -- canon/)
+          if [ -n "$CHANGED" ]; then
+            echo "ERROR: Canonical read-only canon/ files were modified:"
+            echo "$CHANGED"
+            exit 1
+          fi
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Ruff
+        run: python3 -m pip install --upgrade pip ruff
+
+      - name: Lint scripts
+        run: ruff check scripts/
+
+      - name: Verify governance & static-site security headers
+        run: python3 scripts/check_governance.py
+
+      - name: Run Python unit test suites
+        run: |
+          python3 -m unittest \
+            scripts/hooks/test_guard.py \
+            scripts/test_check_governance.py \
+            -v
